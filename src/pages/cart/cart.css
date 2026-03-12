@@ -1,0 +1,215 @@
+.savat{
+    display: flex;
+    justify-content: space-between;
+}
+
+.boshSavat{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+
+    width: 100%;
+    height: 300px;
+    margin-top: 150px;
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255);
+}
+
+.boshSavat h3{
+    font-size: 26px;
+    color: #000;
+}
+
+.boshSavat p{
+    font-size: 20px;
+    color: #868695;
+}
+
+.boshSavat button{
+    margin-top: 40px;
+    height: 50px;
+    width: 200px;
+    background-color: #a73afd;
+    border: none;
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+
+    transition: 0.1s ease-out;
+}
+
+.boshSavat button:hover{
+    background-color: #b95dff;
+}
+
+.boshSavat button:active{
+    transform: scale(0.95);
+}
+
+.savatMain{
+    /* margin-top: 150px; */
+    margin-block: 150px 50px;
+    width: 1000px;
+    background-color: #fff;
+    border-radius: 20px;
+    padding-block: 20px 40px;
+}
+
+.savatMain h2{
+    font-size: 26px;
+    font-weight: 800;
+    color: #000;
+    margin-left: 30px;
+    padding-bottom: 10px;
+}
+
+.productNum{
+    margin-left: 30px;
+    padding-bottom: 30px;
+    font-size: 14px;
+    color: #868695;
+}
+
+.savatPr{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.savatDec{
+    display: flex;
+    gap: 30px;
+}
+
+.savatDec img{
+    width: 110px;
+    height: 150px;
+    border-radius: 10px;
+    margin-left: 30px;
+}
+
+.savatDecInfo{
+    width: 350px;
+}
+
+.savatDecInfo p{
+    font-size: 18px;
+    font-weight: 500;
+    color: #000;
+}
+
+.savatDecInfo button{
+    margin-top: 50px;
+    width: 30px;
+    height: 40px; 
+    border-radius: 10px;
+    border: none;
+    background-color: #d296ff;  
+
+    color: #fff;
+    font-weight: 700;
+    font-size: 18px;
+
+    transition: 0.1s ease-out;
+}
+
+.savatDecInfo button:hover{
+    background-color: #a73afd;
+}
+
+.productPrice{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.productPrice h5{
+    font-size: 20px;
+    font-weight: 600;
+    color: #ff4444;
+}
+
+.productCount{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.productCount button{
+    width: 30px;
+    height: 30px;
+    border-radius: 10px;
+    border: none;
+    background-color: #f1f1f5;
+
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.savatTitle{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.savatAside{
+    position: sticky;
+    top: 150px;
+    /* margin-top: 150px;    */
+    padding: 20px;
+
+    width: 400px;
+    height: 200px;
+    border-radius: 16px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.submit{
+    width: 100%;
+    height: 50px;
+    border: none;
+    background-color: #a73afd;
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.clear{
+    margin-right: 30px;
+    width: 100px;
+    height: 30px;
+    border-radius: 10px;
+    border: none;
+    background-color: #e8e8e8;
+
+    font-size: 15   px;
+    font-weight: 600;
+}
+
+.savatAside p{
+    font-size: 20px;
+    font-weight: 500;
+    color: #868695;
+}
+
+.priceDec{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* margin-top: 20px; */
+}
+
+.priceDec h3{
+    font-size: 26px;
+    
+}
