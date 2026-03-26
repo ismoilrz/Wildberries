@@ -6,4 +6,4 @@ export function useGet<T>(endpoint: string, queryKey?: string) {
         queryKey: [queryKey || endpoint],
         queryFn: () => apiGet<T>(endpoint) 
     });
-}
+};

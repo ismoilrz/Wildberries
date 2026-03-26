@@ -2,6 +2,7 @@ import React from "react";
 import { useGet } from "../../hooks/hooks";
 import { useCart } from "../../context/cartContext";
 import './home.css'
+import Skeleton from "../../components/loading/loading";
 
 interface Product {
   id: string | number; 
@@ -26,7 +27,9 @@ const Home: React.FC<HomeProps> = ({ search }) => {
   if (isLoading) {
     return (
       <div className="SkFor container">
-        <h2>Yuklanmoqda...</h2>
+        {Array.from({ length: 18 }).map((_, i) => (
+          <Skeleton key={i} />
+        ))}
       </div>
     );
   }

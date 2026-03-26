@@ -51,3 +51,11 @@
     height: 100%;
     border-radius: 16px;
 }
+
+.SkFor{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 140px;
+}
